@@ -152,7 +152,8 @@ async function generate() {
       method: 'POST',
       headers: {
         'content-type': 'application/json',
-        'anthropic-version': '2023-06-01',
+        'anthropic-version': '2023-06-01', 
+       'x-api-key': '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',
         'anthropic-dangerous-direct-browser-access': 'true'
       },
       body: JSON.stringify({ model: 'claude-sonnet-4-5', max_tokens: 1024, messages: [{ role: 'user', content: prompt }] })
